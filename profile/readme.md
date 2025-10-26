@@ -4,35 +4,34 @@
 
 <div align="center" style="text-align: center;">
 
-  <a href="https://{{ORGANIZATION_USERNAME}}.github.io">
-    <img src="https://{{ORGANIZATION_PROFILE_PICTURE_URL}}" alt="{{ORGANIZATION_NAME}}" width="200">
+  <a href="https://appduplex.com">
+    <img src="https://{{ORGANIZATION_PROFILE_PICTURE_URL}}" alt="appduplex.com" width="200">
   </a>
 
 <br><br>
 
-  <h1><i>{{ORGANIZATION_TAGLINE}}</i></h1>
+  <h1><i>Supercharge WordPress to the Next Level</i></h1>
 
-  <br>
+  <!-- <br>
 
   <h2>
-    <a href="https://{{ORGANIZATION_URL}}">🏠 Home</a> 
-    <a href="https://{{ORGANIZATION_URL}}">📚 Read the Docs</a> 
-    <a href="https://{{ORGANIZATION_URL}}">🫅 Be a Sponsor</a> 
-    <a href="https://{{ORGANIZATION_URL}}">🛟 Get Support</a> 
-    <a href="https://{{ORGANIZATION_URL}}">☎️ Contact Us</a> 
-    <a href="https://{{ORGANIZATION_URL}}">♥️ Join the Community</a> 
-  </h2>
+    <a href="https://appduplex.com">🏠 Home</a> 
+    <a href="https://appduplex.com">📚 Read the Docs</a> 
+    <a href="https://appduplex.com">🫅 Be a Sponsor</a> 
+    <a href="https://appduplex.com">🛟 Get Support</a> 
+    <a href="https://appduplex.com">☎️ Contact Us</a> 
+    <a href="https://appduplex.com">♥️ Join the Community</a> 
+  </h2> -->
 
 </div>
 
 <br><br><br><br>
 
-# 🚀 {{ORGANIZATION_NAME}}
+# 🚀 Appduplex
 
-Welcome to the official GitHub organization of {{ORGANIZATION_NAME}}! We're dedicated to
-{{BRIEF_MISSION_STATEMENT_OR_PURPOSE_OF_THE_ORGANIZATION}}.
+A premium WordPress plugin development company.
 
-<br><br>
+<!-- <br><br>
 
 # 🌟 About Us
 
@@ -44,9 +43,9 @@ Welcome to the official GitHub organization of {{ORGANIZATION_NAME}}! We're dedi
 
 - ## Our Vision:
 
-  {{YOUR_ORGANIZATIONS__VISION_STATEMENT}}
+  {{YOUR_ORGANIZATIONS__VISION_STATEMENT}} -->
 
-<br><br>
+<!-- <br><br>
 
 # 🛠️ What We Do
 
@@ -64,9 +63,9 @@ Welcome to the official GitHub organization of {{ORGANIZATION_NAME}}! We're dedi
 
 - ## 🤝 Community:
 
-  {{COMMUNITY_INITIATIVES_OR_SUPPORT}}
+  {{COMMUNITY_INITIATIVES_OR_SUPPORT}} -->
 
-<br><br>
+<!-- <br><br>
 
 # 🛠️ Technology Stack
 
@@ -80,7 +79,7 @@ Welcome to the official GitHub organization of {{ORGANIZATION_NAME}}! We're dedi
 
 ## Infrastructure
 
-- ### {{SAMPLE_INFRASTRUCTURE}}
+- ### {{SAMPLE_INFRASTRUCTURE}} -->
 
 <br><br>
 
@@ -102,19 +101,19 @@ We love contributions! Here's how you can help:
 
 # 📞 Connect With Us
 
-- ### 🌐 Website: [https://{{ORGANIZATION_URL}}][website]
+- ### 🌐 Website: [https://appduplex.com][website]
 
-- ### 📧 Email: [contact@{{ORGANIZATION_URL}}][email]
+- ### 📧 Email: [contact@appduplex.com][email]
 
-- ### 🏗️ Github: [{{ORGANIZATION_USERNAME}}][github]
+- ### 🏗️ Github: [appduplex][github]
 
-- ### 📚 Reddit: [r/{{ORGANIZATION_USERNAME}}][reddit]
+- ### 📚 Reddit: [r/appduplex][reddit]
 
-- ### 💼 LinkedIn: [company/{{ORGANIZATION_USERNAME}}][linkedin]
+- ### 💼 LinkedIn: [company/appduplex][linkedin]
 
-- ### 🐦 X: [{{ORGANIZATION_USERNAME}}][x]
+- ### 🐦 X: [appduplex][x]
 
-- ### 📹 YouTube: [@{{ORGANIZATION_USERNAME}}][youtube]
+- ### 📹 YouTube: [@appduplex][youtube]
 
 <br><br>
 
@@ -142,22 +141,22 @@ Please check individual repositories for specific licensing information.
 
 ---
 
-_Made with ❤️ by [I am Programmer][lead_maintainer] and [The {{ORGANIZATION_NAME}} Team][contributors]._
+_Made with ❤️ by [I am Programmer][lead_maintainer] and [The Appduplex Team][contributors]._
 
 <br><p align="right">(<a href="#readme-top">👆 back to top 👆</a>)</p>
 
 <br><br><br><br>
 
-[website]: https://{{ORGANIZATION_URL}}
-[email]: mailto:contact@{{ORGANIZATION_URL}}
-[reddit]: https://reddit.com/r/{{ORGANIZATION_USERNAME}}
-[github]: https://github.com/{{ORGANIZATION_USERNAME}}
-[youtube]: https://youtube.com/@{{ORGANIZATION_USERNAME}}
-[x]: https://x.com/{{ORGANIZATION_USERNAME}}
-[linkedin]: https://linkedin.com/company/{{ORGANIZATION_USERNAME}}
-[issues]: https://github.com/{{ORGANIZATION_USERNAME}}/{{ORGANIZATION_USERNAME}}/issues
-[contributing]: https://github.com/{{ORGANIZATION_USERNAME}}/{{ORGANIZATION_USERNAME}}/contributing.md
-[contributors]: https://github.com/{{ORGANIZATION_USERNAME}}/{{ORGANIZATION_USERNAME}}/graphs/contributors
-[documentation_repository]: https://github.com/{{ORGANIZATION_USERNAME}}/documentation
+[website]: https://appduplex.com
+[email]: mailto:contact@appduplex.com
+[reddit]: https://reddit.com/r/appduplex
+[github]: https://github.com/appduplex
+[youtube]: https://youtube.com/@appduplex
+[x]: https://x.com/appduplex
+[linkedin]: https://linkedin.com/company/appduplex
+[issues]: https://github.com/appduplex/appduplex/issues
+[contributing]: https://github.com/appduplex/appduplex/contributing.md
+[contributors]: https://github.com/appduplex/appduplex/graphs/contributors
+[documentation_repository]: https://github.com/appduplex/documentation
 [donation]: https://github.com/sponsors/iamprogrammerlk
 [lead_maintainer]: https://github.com/iamprogrammerlk
