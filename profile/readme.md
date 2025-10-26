@@ -5,7 +5,7 @@
 <div align="center" style="text-align: center;">
 
   <a href="https://appduplex.com">
-    <img src="https://{{ORGANIZATION_PROFILE_PICTURE_URL}}" alt="appduplex.com" width="200">
+    <img src="https://avatars.githubusercontent.com/u/17584877?s=200&v=4" alt="appduplex.com" width="200">
   </a>
 
 <br><br>
@@ -29,7 +29,9 @@
 
 # 🚀 Appduplex
 
-A premium WordPress plugin development company.
+A premium WordPress plugin development company specializing in creating powerful, secure, and performance-optimized
+plugins tailored to enhance functionality, boost productivity, and deliver seamless user experiences across WordPress
+websites.
 
 <!-- <br><br>
 
